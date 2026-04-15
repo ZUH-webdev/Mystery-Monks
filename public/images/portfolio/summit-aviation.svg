@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8F4"/>
+      <stop offset="1" stop-color="#FDF1EA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" rx="28" fill="url(#bg)"/>
+  <circle cx="1260" cy="180" r="180" fill="#F2C8A8" fill-opacity="0.35"/>
+  <rect x="120" y="120" width="1360" height="640" rx="28" fill="#FFFFFF" fill-opacity="0.82"/>
+  <path d="M260 600L980 600L1260 500L980 472L832 336L744 336L806 472L538 472L428 374L354 374L398 472L260 472V600Z" fill="#F2C8A8" fill-opacity="0.86"/>
+  <text x="120" y="840" fill="#2F2A28" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="800">Summit Aviation Campaign</text>
+</svg>

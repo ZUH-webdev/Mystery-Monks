@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1200" viewBox="0 0 1000 1200" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF8F4"/>
+      <stop offset="1" stop-color="#FDF1EA"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="1200" rx="28" fill="url(#bg)"/>
+  <rect x="90" y="110" width="820" height="980" rx="26" fill="#FFFFFF" fill-opacity="0.8"/>
+  <circle cx="500" cy="420" r="175" fill="#F2C8A8" fill-opacity="0.35"/>
+  <rect x="250" y="700" width="500" height="18" rx="9" fill="#F2C8A8" fill-opacity="0.7"/>
+  <rect x="300" y="742" width="400" height="12" rx="6" fill="#E2B895" fill-opacity="0.68"/>
+  <rect x="220" y="790" width="560" height="190" rx="18" fill="#FBE9DE"/>
+  <text x="90" y="1140" fill="#2F2A28" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="800">Nova Skin Launch</text>
+</svg>
