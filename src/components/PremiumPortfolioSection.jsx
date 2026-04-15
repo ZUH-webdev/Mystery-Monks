@@ -87,7 +87,7 @@ const PremiumPortfolioSection = () => {
   const bentoItems = filteredItems.slice(0, 5)
 
   return (
-    <section id="portfolio" className="relative py-20 md:py-28">
+    <section id="portfolio" className="relative py-14 md:py-24 lg:py-28">
       <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(circle_at_15%_20%,rgba(255,90,60,.12),transparent_35%),radial-gradient(circle_at_85%_10%,rgba(124,58,237,.10),transparent_36%),linear-gradient(180deg,rgba(255,255,255,.5),rgba(247,248,252,.95))]" />
 
       <div className="mx-auto w-[min(1360px,94%)]">
@@ -105,7 +105,7 @@ const PremiumPortfolioSection = () => {
             <p className="inline-flex rounded-full border border-orange-200 bg-orange-50 px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-orange-700">
               Portfolio
             </p>
-            <h2 className="font-['Bricolage_Grotesque',sans-serif] text-4xl font-extrabold leading-[1.04] tracking-[-0.03em] text-slate-900 md:text-5xl lg:text-6xl">
+            <h2 className="font-['Bricolage_Grotesque',sans-serif] text-3xl font-extrabold leading-[1.05] tracking-[-0.03em] text-slate-900 sm:text-4xl md:text-5xl lg:text-6xl">
               Proven Systems. Measurable Results.
             </h2>
             <p className="text-base leading-8 text-slate-600 md:text-lg">
@@ -113,8 +113,8 @@ const PremiumPortfolioSection = () => {
             </p>
           </motion.div>
 
-          <motion.div variants={cardFade} className="sticky top-24 z-20 w-fit rounded-full border border-white/70 bg-white/84 p-1.5 shadow-[0_16px_44px_rgba(15,23,42,.08)] backdrop-blur-xl">
-            <div className="flex flex-wrap items-center gap-1.5">
+          <motion.div variants={cardFade} className="z-20 w-full overflow-x-auto pb-1 md:sticky md:top-24 md:w-fit md:overflow-visible md:pb-0">
+            <div className="flex w-max items-center gap-1.5 rounded-full border border-white/70 bg-white/84 p-1.5 shadow-[0_16px_44px_rgba(15,23,42,.08)] backdrop-blur-xl">
               {categoryFilters.map((filter) => {
                 const isActive = activeCategory === filter
                 return (
@@ -122,7 +122,7 @@ const PremiumPortfolioSection = () => {
                     key={filter}
                     type="button"
                     onClick={() => setActiveCategory(filter)}
-                    className={`relative rounded-full px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] transition-colors md:text-sm ${
+                    className={`relative whitespace-nowrap rounded-full px-3.5 py-2 text-[11px] font-semibold uppercase tracking-[0.12em] transition-colors sm:px-4 sm:text-xs md:text-sm ${
                       isActive ? 'text-orange-700' : 'text-slate-600 hover:text-slate-800'
                     }`}
                   >
@@ -233,7 +233,7 @@ const PortfolioBentoCard = ({ item, className, index }) => {
       onMouseMove={handleMove}
       className={`group relative overflow-hidden rounded-3xl border border-white/50 bg-white/78 shadow-[0_30px_70px_rgba(15,23,42,.12)] backdrop-blur ${className}`}
     >
-      <div className="relative h-full min-h-[290px] overflow-hidden md:min-h-[320px] lg:min-h-[360px]">
+      <div className="relative h-full min-h-[240px] overflow-hidden sm:min-h-[290px] md:min-h-[320px] lg:min-h-[360px]">
         <img
           src={item.image}
           alt={item.title}
@@ -246,7 +246,7 @@ const PortfolioBentoCard = ({ item, className, index }) => {
           playsInline
           preload="metadata"
           src={item.video}
-          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-350 ${isHovering ? 'opacity-100' : 'opacity-0'}`}
+          className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-350 ${isHovering ? 'opacity-100' : 'opacity-0 md:opacity-0'}`}
         />
 
         <div className="absolute right-4 top-4 rounded-full border border-white/50 bg-white/72 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-700 backdrop-blur">
@@ -261,20 +261,20 @@ const PortfolioBentoCard = ({ item, className, index }) => {
             scale: isHovering ? 1 : 0.85,
           }}
           transition={{ type: 'spring', stiffness: 300, damping: 30, mass: 0.2 }}
-          className="pointer-events-none absolute z-20 flex h-[72px] w-[72px] items-center justify-center rounded-full border border-white/50 bg-white/70 text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-900 shadow-xl backdrop-blur"
+          className="pointer-events-none absolute z-20 hidden h-[72px] w-[72px] items-center justify-center rounded-full border border-white/50 bg-white/70 text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-900 shadow-xl backdrop-blur md:flex"
         >
           Play
         </motion.div>
 
         <div
           className={`absolute inset-0 transition-opacity duration-300 ${
-            isHovering ? 'opacity-100' : 'opacity-0'
+            isHovering ? 'opacity-100' : 'opacity-100 md:opacity-0'
           }`}
         >
           <div className="absolute inset-0 bg-gradient-to-t from-slate-900/55 via-slate-900/20 to-transparent" />
-          <div className="absolute bottom-0 left-0 right-0 rounded-t-3xl border-t border-white/20 bg-white/14 p-5 backdrop-blur-xl">
+          <div className="absolute bottom-0 left-0 right-0 rounded-t-3xl border-t border-white/20 bg-white/14 p-4 backdrop-blur-xl sm:p-5">
             <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-orange-200">{item.category}</p>
-            <h3 className="mt-2 text-lg font-semibold leading-tight text-white md:text-xl">{item.title}</h3>
+            <h3 className="mt-2 text-base font-semibold leading-tight text-white sm:text-lg md:text-xl">{item.title}</h3>
             <p className="mt-2 text-sm font-semibold text-orange-200">{item.metric}</p>
             <p className="mt-1 text-xs leading-5 text-slate-100/90">{item.industry}  |  {item.proof}</p>
           </div>

@@ -69,7 +69,7 @@ const ProjectDiscoveryModal = ({ isOpen, onClose, activeStep, setActiveStep, sel
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
-          className="fixed inset-0 z-[70] flex items-center justify-center px-4 py-6"
+          className="fixed inset-0 z-[70] flex items-center justify-center overflow-y-auto px-4 py-4 sm:py-6"
         >
           <button
             type="button"
@@ -85,7 +85,7 @@ const ProjectDiscoveryModal = ({ isOpen, onClose, activeStep, setActiveStep, sel
             transition={{ type: 'spring', stiffness: 130, damping: 18 }}
             role="dialog"
             aria-modal="true"
-            className="relative z-10 w-full max-w-4xl overflow-hidden rounded-[2rem] border border-white/70 bg-[linear-gradient(180deg,rgba(255,255,255,.98),rgba(245,247,255,.96))] shadow-[0_30px_100px_rgba(15,23,42,0.22)]"
+            className="relative z-10 my-2 w-full max-w-4xl overflow-hidden rounded-[1.5rem] border border-white/70 bg-[linear-gradient(180deg,rgba(255,255,255,.98),rgba(245,247,255,.96))] shadow-[0_30px_100px_rgba(15,23,42,0.22)] sm:my-4 sm:rounded-[2rem]"
           >
             <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(255,90,60,.12),transparent_30%),radial-gradient(circle_at_80%_20%,rgba(124,58,237,.12),transparent_32%),radial-gradient(circle_at_50%_90%,rgba(59,130,246,.08),transparent_28%)]" />
             <div className="modal-noise pointer-events-none absolute inset-0 opacity-25 mix-blend-multiply" />
@@ -113,8 +113,8 @@ const ProjectDiscoveryModal = ({ isOpen, onClose, activeStep, setActiveStep, sel
               </div>
             </div>
 
-            <div className="relative z-10 grid gap-0 lg:grid-cols-[1.08fr_.92fr]">
-              <div className="p-5 sm:p-6 lg:p-7">
+            <div className="relative z-10 grid max-h-[82vh] gap-0 overflow-y-auto lg:max-h-[86vh] lg:grid-cols-[1.08fr_.92fr]">
+              <div className="p-4 sm:p-6 lg:p-7">
                 <AnimatePresence mode="wait">
                   {activeStep === 1 ? (
                     <motion.div key="step-1" variants={stepVariants} initial="hidden" animate="visible" exit="exit" className="space-y-5">
@@ -124,7 +124,7 @@ const ProjectDiscoveryModal = ({ isOpen, onClose, activeStep, setActiveStep, sel
                         <p className="mt-2 max-w-xl text-sm leading-6 text-slate-600">Choose the outcome you want most. We&apos;ll tailor the strategy, scope, and next steps around that objective.</p>
                       </div>
 
-                      <div className="grid gap-3 sm:grid-cols-3">
+                      <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3">
                         {goals.map((goal) => {
                           const isSelected = selectedGoal === goal.id
                           return (
@@ -157,7 +157,7 @@ const ProjectDiscoveryModal = ({ isOpen, onClose, activeStep, setActiveStep, sel
                         })}
                       </div>
 
-                      <div className="flex items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-xs text-slate-500">
+                      <div className="flex flex-col items-start justify-between gap-3 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-xs text-slate-500 sm:flex-row sm:items-center">
                         <span>Choose one to continue.</span>
                         <button
                           type="button"
@@ -191,7 +191,7 @@ const ProjectDiscoveryModal = ({ isOpen, onClose, activeStep, setActiveStep, sel
                         <p className="text-xs text-emerald-700">No commitment. No pressure. Replies typically land within 15 minutes.</p>
                       </div>
 
-                      <div className="flex flex-wrap items-center gap-3 pt-1">
+                      <div className="flex flex-col items-stretch gap-3 pt-1 sm:flex-row sm:items-center">
                         <button
                           type="submit"
                           className="liquid-button group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full bg-gradient-to-r from-orange-500 via-orange-400 to-red-500 px-6 py-3.5 text-sm font-semibold text-white shadow-[0_18px_40px_rgba(255,90,60,.26)] transition-transform hover:scale-[1.02]"
@@ -212,7 +212,7 @@ const ProjectDiscoveryModal = ({ isOpen, onClose, activeStep, setActiveStep, sel
                 </AnimatePresence>
               </div>
 
-              <div className="border-t border-slate-200 bg-white/[0.55] p-5 sm:p-6 lg:border-l lg:border-t-0 lg:p-7">
+              <div className="border-t border-slate-200 bg-white/[0.55] p-4 sm:p-6 lg:border-l lg:border-t-0 lg:p-7">
                 <div className="rounded-[1.4rem] border border-slate-200 bg-white p-5 shadow-[0_16px_50px_rgba(15,23,42,.10)]">
                   <div className="mb-4 flex items-center gap-3">
                     <div className="h-12 w-12 overflow-hidden rounded-2xl bg-gradient-to-br from-orange-500 to-red-500 shadow-sm">

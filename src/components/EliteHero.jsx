@@ -55,7 +55,7 @@ const imageVariants = {
 
 const EliteHero = () => {
   return (
-    <section id="home" className="relative isolate overflow-hidden py-24 md:py-32">
+    <section id="home" className="relative isolate overflow-hidden py-20 md:py-28">
       <div className="hero-mesh pointer-events-none absolute inset-0 -z-20" />
       <div className="hero-grain pointer-events-none absolute inset-0 -z-10 opacity-40" />
 
@@ -64,7 +64,7 @@ const EliteHero = () => {
       <div className="pointer-events-none absolute right-0 top-44 h-80 w-80 rounded-full bg-violet-300/28 blur-3xl" />
 
       <div className="mx-auto w-[min(1240px,92%)]">
-        <div className="mb-8 overflow-hidden rounded-full border border-slate-200/80 bg-white/70 py-2.5 backdrop-blur-md">
+        <div className="mb-7 overflow-hidden rounded-full border border-slate-200/80 bg-white/70 py-2 backdrop-blur-md md:mb-8 md:py-2.5">
           <div className="hero-ticker flex min-w-max items-center gap-6 whitespace-nowrap text-xs font-medium uppercase tracking-[0.18em] text-slate-600">
             {[...trustTickerItems, ...trustTickerItems].map((item, index) => (
               <span key={`${item}-${index}`} className="inline-flex items-center gap-2">
@@ -86,7 +86,7 @@ const EliteHero = () => {
             <div className="space-y-9">
               <motion.h1
                 variants={itemVariants}
-                className="max-w-3xl font-['Bricolage_Grotesque',sans-serif] text-5xl font-extrabold leading-[0.98] tracking-[-0.035em] text-slate-900 sm:text-6xl md:text-7xl xl:text-[5.5rem]"
+                className="max-w-3xl font-['Bricolage_Grotesque',sans-serif] text-4xl font-extrabold leading-[1.02] tracking-[-0.03em] text-slate-900 sm:text-5xl md:text-6xl xl:text-[5.5rem]"
               >
                 We Do Not Make Videos,
                 <span className="mt-2 block text-slate-900">
@@ -96,7 +96,7 @@ const EliteHero = () => {
 
               <motion.p
                 variants={itemVariants}
-                className="max-w-2xl text-pretty text-base leading-8 text-slate-600 sm:text-lg md:text-xl md:leading-9"
+                className="max-w-2xl text-pretty text-base leading-7 text-slate-600 sm:text-lg sm:leading-8 md:text-xl md:leading-9"
               >
                 Conversion-first video systems for growth-stage brands that need more pipeline, more sales velocity, and measurable ROI.
               </motion.p>
@@ -121,7 +121,7 @@ const EliteHero = () => {
                 <div className="flex flex-wrap items-center gap-3">
                   <button
                     type="button"
-                    className="hero-cta-shine group relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-gradient-to-r from-orange-500 to-red-500 px-8 py-4 text-sm font-semibold tracking-[0.05em] text-white shadow-[0_16px_40px_rgba(255,90,60,.35)] transition-all duration-300 hover:scale-[1.03] hover:shadow-[0_24px_60px_rgba(255,90,60,.42)]"
+                    className="hero-cta-shine group relative inline-flex items-center gap-2 overflow-hidden rounded-full bg-gradient-to-r from-orange-500 to-red-500 px-6 py-3.5 text-sm font-semibold tracking-[0.05em] text-white shadow-[0_16px_40px_rgba(255,90,60,.35)] transition-all duration-300 hover:scale-[1.03] hover:shadow-[0_24px_60px_rgba(255,90,60,.42)] sm:px-8 sm:py-4"
                   >
                     Get Your Free Growth Strategy Call
                     <span className="transition-transform duration-300 group-hover:translate-x-1">-&gt;</span>
@@ -129,7 +129,7 @@ const EliteHero = () => {
 
                   <button
                     type="button"
-                    className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/80 px-7 py-4 text-sm font-semibold tracking-[0.05em] text-slate-700 backdrop-blur-lg transition-all duration-300 hover:border-cyan-300/45 hover:bg-white"
+                    className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/80 px-6 py-3.5 text-sm font-semibold tracking-[0.05em] text-slate-700 backdrop-blur-lg transition-all duration-300 hover:border-cyan-300/45 hover:bg-white sm:px-7 sm:py-4"
                   >
                     <span className="inline-flex h-7 w-7 items-center justify-center rounded-full bg-violet-100 text-[11px] text-violet-700">Play</span>
                     See How It Works
@@ -172,7 +172,7 @@ const EliteHero = () => {
             whileHover={{ y: -6, rotateY: -2 }}
             transition={{ duration: 0.4, ease: 'easeOut' }}
           >
-            <div className="hero-device relative mx-auto w-full max-w-[560px] rounded-[2rem] border border-white/70 bg-white/76 p-3 shadow-[0_30px_80px_rgba(15,23,42,.12)] backdrop-blur-xl">
+            <div className="hero-device relative mx-auto w-full max-w-[560px] rounded-[1.6rem] border border-white/70 bg-white/76 p-2.5 shadow-[0_30px_80px_rgba(15,23,42,.12)] backdrop-blur-xl sm:rounded-[2rem] sm:p-3">
               <div className="absolute -left-8 -top-8 h-40 w-40 rounded-full bg-orange-200/35 blur-3xl" />
               <div className="absolute -bottom-10 -right-8 h-44 w-44 rounded-full bg-violet-200/35 blur-3xl" />
 
@@ -211,10 +211,10 @@ const EliteHero = () => {
                 </div>
               </div>
 
-              <div className="float-soft absolute -left-5 top-12 rounded-xl border border-slate-200 bg-white/90 px-4 py-3 text-xs font-semibold text-slate-700 shadow-lg backdrop-blur">
+              <div className="float-soft absolute -left-2 top-8 rounded-xl border border-slate-200 bg-white/90 px-3 py-2 text-[11px] font-semibold text-slate-700 shadow-lg backdrop-blur sm:-left-5 sm:top-12 sm:px-4 sm:py-3 sm:text-xs">
                 +72% conversions in 30 days
               </div>
-              <div className="float-soft-delayed absolute -bottom-4 right-6 rounded-xl border border-slate-200 bg-white/90 px-4 py-3 text-xs font-semibold text-slate-700 shadow-lg backdrop-blur">
+              <div className="float-soft-delayed absolute -bottom-3 right-3 rounded-xl border border-slate-200 bg-white/90 px-3 py-2 text-[11px] font-semibold text-slate-700 shadow-lg backdrop-blur sm:-bottom-4 sm:right-6 sm:px-4 sm:py-3 sm:text-xs">
                 Best ROI we have seen
               </div>
             </div>

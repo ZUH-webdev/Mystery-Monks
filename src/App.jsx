@@ -78,11 +78,11 @@ const App = () => {
         initial={{ y: -42, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ type: 'spring', stiffness: 100, damping: 16 }}
-        className="fixed inset-x-0 top-6 z-50"
+        className="fixed inset-x-0 top-3 z-50 sm:top-4 md:top-6"
       >
         <motion.div
           style={{ scale: navScale, opacity: navOpacity, y: navY, paddingTop: navPaddingY, paddingBottom: navPaddingY }}
-          className="premium-nav-shell mx-auto flex w-[min(1240px,92%)] items-center justify-between rounded-[1.6rem] border border-white/75 bg-white/72 px-4 shadow-[0_20px_50px_rgba(15,23,42,0.14)] backdrop-blur-md lg:px-5"
+          className="premium-nav-shell mx-auto flex w-[min(1240px,90%)] items-center justify-between rounded-[1.35rem] border border-white/75 bg-white/72 px-3.5 shadow-[0_20px_50px_rgba(15,23,42,0.14)] backdrop-blur-md sm:w-[min(1240px,94%)] sm:px-4 md:rounded-[1.6rem] lg:px-5"
         >
           <button
             type="button"
@@ -239,7 +239,7 @@ const App = () => {
 
         <PremiumPortfolioSection />
 
-        <section id="services" className="mx-auto w-[min(1140px,92%)] py-10">
+        <section id="services" className="mx-auto w-[min(1140px,92%)] py-10 md:py-14">
           <div className="grid gap-4 sm:grid-cols-3">
             {['Performance Ads', 'Product Explainers', 'Founder Stories'].map((item) => (
               <article key={item} className="rounded-2xl border border-white/70 bg-white/72 p-6 shadow-sm">
@@ -250,21 +250,21 @@ const App = () => {
           </div>
         </section>
 
-        <section id="case-studies" className="mx-auto w-[min(1140px,92%)] py-20">
+        <section id="case-studies" className="mx-auto w-[min(1140px,92%)] py-14 md:py-20">
           <div className="rounded-3xl border border-violet-100 bg-violet-50/60 p-8">
             <h2 className="font-['Poppins',sans-serif] text-3xl font-semibold text-slate-900">Case Studies</h2>
             <p className="mt-3 max-w-2xl text-slate-700">See how paid campaigns and landing pages performed after upgrading video creative strategy.</p>
           </div>
         </section>
 
-        <section id="about" className="mx-auto w-[min(1140px,92%)] py-10">
+        <section id="about" className="mx-auto w-[min(1140px,92%)] py-10 md:py-14">
           <div className="rounded-3xl border border-white/60 bg-white/70 p-8">
             <h2 className="font-['Poppins',sans-serif] text-3xl font-semibold text-slate-900">About</h2>
             <p className="mt-3 max-w-2xl text-slate-600">A senior production team with 10+ years of cross-industry storytelling and direct-response execution.</p>
           </div>
         </section>
 
-        <section id="testimonials" className="mx-auto w-[min(1140px,92%)] pb-28 pt-20">
+        <section id="testimonials" className="mx-auto w-[min(1140px,92%)] pb-24 pt-14 md:pb-28 md:pt-20">
           <div className="rounded-3xl border border-white/60 bg-white/70 p-8 shadow-[0_18px_44px_rgba(15,23,42,.08)]">
             <h2 className="font-['Poppins',sans-serif] text-3xl font-semibold text-slate-900">Testimonials</h2>
             <p className="mt-3 max-w-2xl text-slate-600">"The most consistent video ROI partner we have worked with."</p>
@@ -278,7 +278,7 @@ const App = () => {
       <div className="fixed inset-x-4 bottom-4 z-40 md:hidden">
         <button
           type="button"
-          className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-orange-500 to-red-500 px-5 py-3 text-sm font-semibold text-white shadow-[0_14px_32px_rgba(255,90,60,.38)]"
+          className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-orange-500 to-red-500 px-5 py-3.5 text-sm font-semibold text-white shadow-[0_14px_32px_rgba(255,90,60,.38)]"
           onClick={openDiscovery}
         >
           Get Info & Pricing

@@ -7,18 +7,18 @@ const checklistItems = [
 
 const RevenueStrategySection = () => {
   return (
-    <section id="contact" className="relative mx-auto w-[min(1240px,92%)] py-20 md:py-28">
+    <section id="contact" className="relative mx-auto w-[min(1240px,92%)] py-14 md:py-24 lg:py-28">
       <div className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(circle_at_15%_20%,rgba(255,90,60,.12),transparent_28%),radial-gradient(circle_at_85%_12%,rgba(124,58,237,.12),transparent_30%),linear-gradient(180deg,rgba(255,255,255,.7),rgba(245,247,255,.94))]" />
       <div className="paper-noise pointer-events-none absolute inset-0 -z-10 opacity-35 mix-blend-multiply" />
 
       <div className="grid gap-8 lg:grid-cols-[1.15fr_.85fr] lg:gap-10">
-        <div className="space-y-8 rounded-[2rem] border border-white/70 bg-white/75 p-8 shadow-[0_24px_70px_rgba(15,23,42,.09)] backdrop-blur-xl md:p-10">
+        <div className="space-y-8 rounded-[2rem] border border-white/70 bg-white/75 p-6 shadow-[0_24px_70px_rgba(15,23,42,.09)] backdrop-blur-xl sm:p-7 md:p-10">
           <div className="inline-flex items-center rounded-full border border-orange-200 bg-orange-50 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-orange-700">
             Revenue Strategy
           </div>
 
           <div className="space-y-4">
-            <h2 className="max-w-2xl font-['Bricolage_Grotesque',sans-serif] text-4xl font-extrabold leading-[1.02] tracking-[-0.03em] text-slate-900 md:text-5xl">
+            <h2 className="max-w-2xl font-['Bricolage_Grotesque',sans-serif] text-3xl font-extrabold leading-[1.04] tracking-[-0.03em] text-slate-900 sm:text-4xl md:text-5xl">
               Let&apos;s Build Your Next Revenue Machine.
             </h2>
             <p className="max-w-2xl text-base leading-8 text-slate-600 md:text-lg">
@@ -61,12 +61,12 @@ const RevenueStrategySection = () => {
           <div className="pointer-events-none absolute inset-[1px] rounded-[1.95rem] border border-transparent bg-[linear-gradient(135deg,rgba(255,90,60,.0),rgba(255,90,60,.18),rgba(255,255,255,.05),rgba(124,58,237,.14),rgba(255,90,60,.0))] opacity-70 [mask:linear-gradient(#000_0_0)_content-box,linear-gradient(#000_0_0)] [mask-composite:exclude]" />
 
           <div className="relative overflow-hidden rounded-[1.7rem] border border-slate-200 bg-white p-5 sm:p-6">
-            <div className="mb-5 flex items-center justify-between">
+            <div className="mb-5 flex flex-col items-start justify-between gap-3 sm:flex-row sm:items-center">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">High-Trust Form</p>
                 <p className="mt-1 text-sm text-slate-600">Share the basics. We will prepare the right next step.</p>
               </div>
-              <div className="flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-xs font-semibold text-emerald-700">
+              <div className="flex flex-wrap items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-[11px] font-semibold text-emerald-700 sm:text-xs">
                 <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-500" />
                 Our team is currently online. Average response: 8 minutes.
               </div>
@@ -83,7 +83,7 @@ const RevenueStrategySection = () => {
                   <span>Project tier</span>
                   <span className="font-semibold text-slate-900">Scale</span>
                 </div>
-                <div className="grid grid-cols-3 gap-2">
+                <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
                   {['Growth', 'Scale', 'Dominance'].map((tier) => (
                     <button key={tier} type="button" className="rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm font-medium text-slate-700 transition-all hover:border-orange-200 hover:bg-orange-50 hover:text-orange-700">
                       {tier}
